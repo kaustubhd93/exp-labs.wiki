@@ -38,6 +38,16 @@
 
 # Introduction
 
+## Architecture 
+
+![](https://docs.docker.com/engine/images/engine-components-flow.png)
+
+- Docker works on a client server model, where the docker-cli (client) interacts with the docker daemon (server) via a REST API. 
+- The docker-cli manages components like images, container, volumes and network
+- An image is a read only template of the instructions in Dockerfile. (This is what makes docker portable)
+- A container is a runnable instance of the image.
+
+
 ## Docker hierarchy
 
 - Stack
