@@ -25,7 +25,7 @@
 ## Validation process (commonly known as chain of trust)
 
 - Your browser connects to a site via HTTPS and downloads the certificate.
-- The certificate if not the root certificate.
+- The certificate is not the root certificate.
 - Your browser downloads the certificate that was used to sign the certificate on the site.
 - But this certificate is still not the root certificate. 
 - Your browser once more looks up the certificate that signed this intermediate certificate and it finally gets the root certificate.
