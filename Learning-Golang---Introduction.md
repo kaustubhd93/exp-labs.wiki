@@ -14,3 +14,7 @@
 - garbage collected (no need to manage garbage collection)
 - built in concurrency
 - whole project compiles into one binary
+
+# Tutorials followed : 
+
+- [Freecodecamp Golang tutorial](https://www.youtube.com/watch?v=YS4e4q9oBaU)
