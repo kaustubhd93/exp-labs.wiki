@@ -31,3 +31,11 @@ i := 1
 # Key points
 
 - In golang, assigning a variable but not using it anywhere throws an error directly. Golang does not allow to keep unused variables in it's code file.
+- Variables cannot be redeclared, they can be reassigned though or can be shadowed.
+- Naming conventions : 
+    - Pascal or camelCase
+    - Capitalize acronyms (HTTP, URL)
+    - keep variable names as concise as possible
+- Type conversions:
+    - dataType(variable)
+    - use strconv package for strings
