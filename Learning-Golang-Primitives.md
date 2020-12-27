@@ -8,7 +8,8 @@ var variable_name bool
 ```
 
 # Numeric Types
-    - Integers
-    - Floating point numbers
-    - Complex numbers
+- Integers
+- Floating point numbers
+- Complex numbers
+
 # Text Types
