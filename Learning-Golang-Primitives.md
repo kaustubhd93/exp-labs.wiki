@@ -1,0 +1,6 @@
+- Boolean Type
+- Numeric Types
+    - Integers
+    - Floating point numbers
+    - Complex numbers
+- Text Types
