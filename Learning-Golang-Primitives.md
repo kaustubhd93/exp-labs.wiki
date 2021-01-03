@@ -30,8 +30,8 @@ var variable_name bool
     - Complex numbers
         ```go
         a := 1 + 2i  
-	b := 2 + 5.4i  
-	fmt.Println(a + b)  
+        b := 2 + 5.4i  
+        fmt.Println(a + b)  
         ```
 
 
