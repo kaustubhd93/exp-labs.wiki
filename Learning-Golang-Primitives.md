@@ -1,4 +1,4 @@
-# Boolean Type
+- Boolean Type
 
 ```golang
 var variable_name bool = false
@@ -7,9 +7,9 @@ var variable_name bool = true
 var variable_name bool 
 ```
 
-# Numeric Types
-- Integers
-- Floating point numbers
-- Complex numbers
+- Numeric Types
+    - Integers
+    - Floating point numbers
+    - Complex numbers
 
-# Text Types
+- Text Types
