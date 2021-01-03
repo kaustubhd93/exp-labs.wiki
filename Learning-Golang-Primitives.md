@@ -36,3 +36,24 @@ var variable_name bool
 
 
 - Text Types
+
+```go
+	s := "Hello world!"
+	// s[n] will give the corresponding ascii valie of the character.
+	fmt.Printf("%v, %T\n", s[1], s[1])
+	// Need to typecast it for displaying the character.
+	fmt.Printf("%v,%T\n", string(s[1]), string(s[1]))
+	q := "I am Go!"
+	// Easy concatenation like Python.
+	fmt.Println(s + q)
+	// Can be parsed as a byte slice to functions.
+	b := []byte(s)
+	fmt.Printf("%v,%T\n", b, b)
+	// A string is declared in double quotes.
+	// A rune is declated in single quotes.
+	// rune is an alias for int32 and is equivalent
+	// to int32 in all ways. It is used, by convention,
+	// to distinguish character values from integer values.
+	spc := '1'
+	fmt.Printf("%v,%T\n", spc, spc)
+```
