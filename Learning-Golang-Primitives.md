@@ -28,5 +28,11 @@ var variable_name bool
         // Similarly we cannot directly use any operator between different float data types even though they are floats.
         ```
     - Complex numbers
+        ```go
+        a := 1 + 2i
+	b := 2 + 5.4i
+	fmt.Println(a + b)
+        ```
+
 
 - Text Types
