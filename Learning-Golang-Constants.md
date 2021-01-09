@@ -1,6 +1,9 @@
+# Naming convention
 
-## Few important things
-- Naming convention
-- Typed constants
-- Untyped constants
+# Typed constants
 
+# Untyped constants
+
+# Enumerated constants 
+
+# Enumeration expressions
