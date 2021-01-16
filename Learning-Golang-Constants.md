@@ -62,3 +62,12 @@ func main() {
 
 ## Enumeration expressions
 > Will come back to this
+
+## Summary
+
+- Constants can be immutable but can be shadowed locally.
+- Can be replaced by the compiler at compile time, the value must be calculable at compile time.
+- Named like variables: 
+    - PascalCase for exported constants 
+    - camelCase for internal constants
+- Typed constants work like immutable variables. Untyped constants work like literals, can interpolate with similar types.
