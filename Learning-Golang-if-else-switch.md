@@ -14,5 +14,13 @@ if expression {
 
 - Syntax
 ```go
+switch expression {
+case val1:
+    //some code here
+case val2:
+    //some code here
+case default:
+    //some code here
+}
 
 ```
