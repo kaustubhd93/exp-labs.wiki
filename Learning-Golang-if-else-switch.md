@@ -14,7 +14,7 @@ if expression {
 
 - Syntax
 ```go
-switch expression {
+switch expression/variable {
 case val1:
     //some code here
 case val2:
