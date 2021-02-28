@@ -38,3 +38,26 @@ type Doctor struct {
     episodes []string
 }
 ```
+- Normally created as types, but anonymous structs are allowed.
+- structs are value types
+- No inheritance, but can use composition via embedding
+- Tags can be added to struct fields to describe field
+```go
+// Animal ...
+type Animal struct {
+	// If we wanted to validate the length of the characters in the name field.
+	// we can use tags. It is the meta data we can use for validation.
+	// Refer this https://stackoverflow.com/questions/10858787/what-are-the-uses-for-tags-in-go
+	Name   string `required_max: "100"`
+	Origin string
+}
+
+func main() {
+	fmt.Println("--------Tags in structs--------")
+	stType := reflect.TypeOf(Animal{})
+	field, _ := stType.FieldByName("Name")
+	fmt.Println(field.Tag)
+	// But what do we do with this tag? This will be decided by the vaildation
+	// framework or logic we use. This tag value is meaningless to GO itself.
+}
+```
