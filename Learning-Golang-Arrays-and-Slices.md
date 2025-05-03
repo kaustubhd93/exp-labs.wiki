@@ -1,6 +1,7 @@
 
 ## Arrays
 
+- The size will always remain fixed.
 - Syntax
 ```go
 var_name := [no_of_elements]datatype{}
@@ -13,6 +14,7 @@ var students [3]string  // Will be initialised to an empty array.
 
 ## Slices
 
+- size is variable here.
 - Syntax
 ```go
 var_name := []datatype{}
